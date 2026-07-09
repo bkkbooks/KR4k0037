@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0037/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0037/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0037_000-kf.yaml, hash: 'sha256:d7aaac946b67182b9da1bdcb1dc866651222a8fae193028c4b20d75e0cdacf04'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0037_000-kf.markers.yaml, hash: 'sha256:0478638b66ed3b3a135be968da4e599485de790f7a61d804e2f06e22fb33419d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0037_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 12640
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 竇娥冤
+  identifiers:
+    krp: KR4k0037
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0037.xml
+  edition:
+    short: kf
+hash: sha256:99538c1658db59d0678868edbce48bddb24d8665ad1d53ae2ff95bee1df9d55a
